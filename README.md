@@ -1,5 +1,7 @@
 # kagi-assistant-client
 
+> **Deprecated:** This repository is archived. Use [ai-export](https://github.com/bevry-vibes/ai-export) instead, which exports Kagi Assistant conversations alongside the other supported harnesses.
+
 API client and crawler for [Kagi Assistant](https://assistant.kagi.com) conversations: fetch public share exports and (with your session cookie) your own conversations, branches, and full message histories — as Markdown or JSON.
 
 ## Install

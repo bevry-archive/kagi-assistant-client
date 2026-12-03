@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "kagi-assistant-client"
 version = "0.1.0"
-description = "API client and crawler for Kagi Assistant conversations"
+description = "Deprecated: use bevry-vibes/ai-export. API client and crawler for Kagi Assistant conversations"
 readme = "README.md"
 license = { text = "RPL-1.5" }
 authors = [{ name = "Benjamin Lupton", email = "b@lupton.cc" }]
